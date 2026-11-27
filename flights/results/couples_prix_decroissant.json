@@ -1,0 +1,5811 @@
+{
+ "source": "ITA Matrix via flight-cli (ak2k/flight-cli), calendrier aller-retour, collecte 2026-11-27",
+ "trajet": "Paris (CDG/ORY) - Cancún (CUN), 1 adulte, économique, EUR",
+ "compagnies": {
+  "AF": "routage AF+ (vols commercialisés Air France)",
+  "TX": "routage TX+ (Air Caraïbes)"
+ },
+ "couples_total": 644,
+ "couples_avec_tarif": 506,
+ "couples_sans_tarif": 138,
+ "par_prix_decroissant": [
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-10",
+   "nuits": 232,
+   "prix_min_eur": 1382,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1382
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-23",
+   "nuits": 245,
+   "prix_min_eur": 1382,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1382
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-20",
+   "nuits": 242,
+   "prix_min_eur": 1352,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1352
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-01",
+   "nuits": 237,
+   "prix_min_eur": 1299,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1299,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-03",
+   "nuits": 239,
+   "prix_min_eur": 1299,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1299,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-02",
+   "nuits": 230,
+   "prix_min_eur": 1298,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1298,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-10",
+   "nuits": 238,
+   "prix_min_eur": 1298,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1298,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-10",
+   "nuits": 246,
+   "prix_min_eur": 1282,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1282
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-16",
+   "nuits": 252,
+   "prix_min_eur": 1282,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1282
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-23",
+   "nuits": 259,
+   "prix_min_eur": 1282,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1282
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-23",
+   "nuits": 252,
+   "prix_min_eur": 1282,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1282
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-23",
+   "nuits": 238,
+   "prix_min_eur": 1282,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1282
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-12",
+   "nuits": 248,
+   "prix_min_eur": 1273,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1273,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-15",
+   "nuits": 251,
+   "prix_min_eur": 1273,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1273,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-17",
+   "nuits": 253,
+   "prix_min_eur": 1273,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1273,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-19",
+   "nuits": 255,
+   "prix_min_eur": 1273,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1273,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-01",
+   "nuits": 223,
+   "prix_min_eur": 1264,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1264,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-03",
+   "nuits": 225,
+   "prix_min_eur": 1264,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1264,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-04",
+   "nuits": 226,
+   "prix_min_eur": 1264,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1264,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-05",
+   "nuits": 227,
+   "prix_min_eur": 1264,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1264,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-06",
+   "nuits": 228,
+   "prix_min_eur": 1264,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1264,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-09",
+   "nuits": 231,
+   "prix_min_eur": 1264,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1264,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-11",
+   "nuits": 233,
+   "prix_min_eur": 1264,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1264,
+   "prix_TX_eur": 1352
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-13",
+   "nuits": 235,
+   "prix_min_eur": 1264,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1264,
+   "prix_TX_eur": 1352
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-16",
+   "nuits": 238,
+   "prix_min_eur": 1264,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1264,
+   "prix_TX_eur": 1382
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-18",
+   "nuits": 240,
+   "prix_min_eur": 1264,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1264,
+   "prix_TX_eur": 1352
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-23",
+   "nuits": 264,
+   "prix_min_eur": 1252,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-23",
+   "nuits": 262,
+   "prix_min_eur": 1252,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-11",
+   "nuits": 247,
+   "prix_min_eur": 1252,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-13",
+   "nuits": 249,
+   "prix_min_eur": 1252,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-18",
+   "nuits": 254,
+   "prix_min_eur": 1252,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-20",
+   "nuits": 256,
+   "prix_min_eur": 1252,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-23",
+   "nuits": 257,
+   "prix_min_eur": 1252,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-23",
+   "nuits": 255,
+   "prix_min_eur": 1252,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-02",
+   "nuits": 232,
+   "prix_min_eur": 1252,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1252,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-10",
+   "nuits": 240,
+   "prix_min_eur": 1252,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1252,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-21",
+   "nuits": 251,
+   "prix_min_eur": 1252,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1252,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-02",
+   "nuits": 231,
+   "prix_min_eur": 1252,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1252,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-10",
+   "nuits": 239,
+   "prix_min_eur": 1252,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1252,
+   "prix_TX_eur": 1282
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-20",
+   "nuits": 249,
+   "prix_min_eur": 1252,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-21",
+   "nuits": 250,
+   "prix_min_eur": 1252,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1252,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-14",
+   "nuits": 242,
+   "prix_min_eur": 1252,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1252,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-23",
+   "nuits": 250,
+   "prix_min_eur": 1252,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-23",
+   "nuits": 248,
+   "prix_min_eur": 1252,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-02",
+   "nuits": 223,
+   "prix_min_eur": 1252,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1252,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-10",
+   "nuits": 231,
+   "prix_min_eur": 1252,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1252,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-21",
+   "nuits": 242,
+   "prix_min_eur": 1252,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1252,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-23",
+   "nuits": 243,
+   "prix_min_eur": 1252,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-23",
+   "nuits": 241,
+   "prix_min_eur": 1252,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-20",
+   "nuits": 235,
+   "prix_min_eur": 1252,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-12",
+   "nuits": 234,
+   "prix_min_eur": 1238,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1238,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-15",
+   "nuits": 237,
+   "prix_min_eur": 1238,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1238,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-17",
+   "nuits": 239,
+   "prix_min_eur": 1238,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1238,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-19",
+   "nuits": 241,
+   "prix_min_eur": 1238,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1238,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-22",
+   "nuits": 244,
+   "prix_min_eur": 1238,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1238,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-20",
+   "nuits": 261,
+   "prix_min_eur": 1222,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-20",
+   "nuits": 259,
+   "prix_min_eur": 1222,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-20",
+   "nuits": 254,
+   "prix_min_eur": 1222,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-20",
+   "nuits": 252,
+   "prix_min_eur": 1222,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-20",
+   "nuits": 247,
+   "prix_min_eur": 1222,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-20",
+   "nuits": 245,
+   "prix_min_eur": 1222,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-20",
+   "nuits": 240,
+   "prix_min_eur": 1222,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-20",
+   "nuits": 238,
+   "prix_min_eur": 1222,
+   "compagnie_min": "TX",
+   "prix_AF_eur": null,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-02",
+   "nuits": 236,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-10",
+   "nuits": 244,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-21",
+   "nuits": 255,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-02",
+   "nuits": 235,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-10",
+   "nuits": 243,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-21",
+   "nuits": 254,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-02",
+   "nuits": 234,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-10",
+   "nuits": 242,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-21",
+   "nuits": 253,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-02",
+   "nuits": 233,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-10",
+   "nuits": 241,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-21",
+   "nuits": 252,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-01",
+   "nuits": 229,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-03",
+   "nuits": 231,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-04",
+   "nuits": 232,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-05",
+   "nuits": 233,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-06",
+   "nuits": 234,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-09",
+   "nuits": 237,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-11",
+   "nuits": 239,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-13",
+   "nuits": 241,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-16",
+   "nuits": 244,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-18",
+   "nuits": 246,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-02",
+   "nuits": 229,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-10",
+   "nuits": 237,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-21",
+   "nuits": 248,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-02",
+   "nuits": 228,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-10",
+   "nuits": 236,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-21",
+   "nuits": 247,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-02",
+   "nuits": 227,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-10",
+   "nuits": 235,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-21",
+   "nuits": 246,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-02",
+   "nuits": 226,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-10",
+   "nuits": 234,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-21",
+   "nuits": 245,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-02",
+   "nuits": 225,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-10",
+   "nuits": 233,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-21",
+   "nuits": 244,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-02",
+   "nuits": 222,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-10",
+   "nuits": 230,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-21",
+   "nuits": 241,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-02",
+   "nuits": 221,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-10",
+   "nuits": 229,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-21",
+   "nuits": 240,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-02",
+   "nuits": 220,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-10",
+   "nuits": 228,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-21",
+   "nuits": 239,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-02",
+   "nuits": 219,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-10",
+   "nuits": 227,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-21",
+   "nuits": 238,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-02",
+   "nuits": 218,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-10",
+   "nuits": 226,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-21",
+   "nuits": 237,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-02",
+   "nuits": 217,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-10",
+   "nuits": 225,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": 1282
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-21",
+   "nuits": 236,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-02",
+   "nuits": 216,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-10",
+   "nuits": 224,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-21",
+   "nuits": 235,
+   "prix_min_eur": 1211,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1211,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-14",
+   "nuits": 244,
+   "prix_min_eur": 1206,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1206,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-14",
+   "nuits": 243,
+   "prix_min_eur": 1206,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1206,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-14",
+   "nuits": 235,
+   "prix_min_eur": 1206,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1206,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-02",
+   "nuits": 243,
+   "prix_min_eur": 1186,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1186,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-10",
+   "nuits": 251,
+   "prix_min_eur": 1186,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1186,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-21",
+   "nuits": 262,
+   "prix_min_eur": 1186,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1186,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-02",
+   "nuits": 242,
+   "prix_min_eur": 1186,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1186,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-10",
+   "nuits": 250,
+   "prix_min_eur": 1186,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1186,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-21",
+   "nuits": 261,
+   "prix_min_eur": 1186,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1186,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-02",
+   "nuits": 241,
+   "prix_min_eur": 1186,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1186,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-10",
+   "nuits": 249,
+   "prix_min_eur": 1186,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1186,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-21",
+   "nuits": 260,
+   "prix_min_eur": 1186,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1186,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-02",
+   "nuits": 240,
+   "prix_min_eur": 1186,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1186,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-10",
+   "nuits": 248,
+   "prix_min_eur": 1186,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1186,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-21",
+   "nuits": 259,
+   "prix_min_eur": 1186,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1186,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-12",
+   "nuits": 240,
+   "prix_min_eur": 1185,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1185,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-15",
+   "nuits": 243,
+   "prix_min_eur": 1185,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1185,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-17",
+   "nuits": 245,
+   "prix_min_eur": 1185,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1185,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-19",
+   "nuits": 247,
+   "prix_min_eur": 1185,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1185,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-22",
+   "nuits": 250,
+   "prix_min_eur": 1185,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1185,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-14",
+   "nuits": 248,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-14",
+   "nuits": 247,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-14",
+   "nuits": 246,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-14",
+   "nuits": 245,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-01",
+   "nuits": 231,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-03",
+   "nuits": 233,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-04",
+   "nuits": 234,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-05",
+   "nuits": 235,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-06",
+   "nuits": 236,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-09",
+   "nuits": 239,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-11",
+   "nuits": 241,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-13",
+   "nuits": 243,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-16",
+   "nuits": 246,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-18",
+   "nuits": 248,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-01",
+   "nuits": 230,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-03",
+   "nuits": 232,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-04",
+   "nuits": 233,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-05",
+   "nuits": 234,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-06",
+   "nuits": 235,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-09",
+   "nuits": 238,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-11",
+   "nuits": 240,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-13",
+   "nuits": 242,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-16",
+   "nuits": 245,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": 1282
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-18",
+   "nuits": 247,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-14",
+   "nuits": 241,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-14",
+   "nuits": 240,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-14",
+   "nuits": 239,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-14",
+   "nuits": 238,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-14",
+   "nuits": 237,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-01",
+   "nuits": 222,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-03",
+   "nuits": 224,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-04",
+   "nuits": 225,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-05",
+   "nuits": 226,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-06",
+   "nuits": 227,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-09",
+   "nuits": 230,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-11",
+   "nuits": 232,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-13",
+   "nuits": 234,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-16",
+   "nuits": 237,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-18",
+   "nuits": 239,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-14",
+   "nuits": 234,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-14",
+   "nuits": 233,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-14",
+   "nuits": 232,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-14",
+   "nuits": 231,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-14",
+   "nuits": 230,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-14",
+   "nuits": 229,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-14",
+   "nuits": 228,
+   "prix_min_eur": 1165,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1165,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-14",
+   "nuits": 255,
+   "prix_min_eur": 1140,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1140,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-14",
+   "nuits": 254,
+   "prix_min_eur": 1140,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1140,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-14",
+   "nuits": 253,
+   "prix_min_eur": 1140,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1140,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-14",
+   "nuits": 252,
+   "prix_min_eur": 1140,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1140,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-12",
+   "nuits": 242,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-15",
+   "nuits": 245,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-17",
+   "nuits": 247,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-19",
+   "nuits": 249,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-22",
+   "nuits": 252,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-12",
+   "nuits": 241,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-15",
+   "nuits": 244,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-17",
+   "nuits": 246,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-19",
+   "nuits": 248,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-22",
+   "nuits": 251,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-12",
+   "nuits": 233,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-15",
+   "nuits": 236,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-17",
+   "nuits": 238,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-19",
+   "nuits": 240,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-22",
+   "nuits": 243,
+   "prix_min_eur": 1139,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1139,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-01",
+   "nuits": 235,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-03",
+   "nuits": 237,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-04",
+   "nuits": 238,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-05",
+   "nuits": 239,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-06",
+   "nuits": 240,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-09",
+   "nuits": 243,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-11",
+   "nuits": 245,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-13",
+   "nuits": 247,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-16",
+   "nuits": 250,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-18",
+   "nuits": 252,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-01",
+   "nuits": 234,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-03",
+   "nuits": 236,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-04",
+   "nuits": 237,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-05",
+   "nuits": 238,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-06",
+   "nuits": 239,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-09",
+   "nuits": 242,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-11",
+   "nuits": 244,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-13",
+   "nuits": 246,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-16",
+   "nuits": 249,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-18",
+   "nuits": 251,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-01",
+   "nuits": 233,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-03",
+   "nuits": 235,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-04",
+   "nuits": 236,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-05",
+   "nuits": 237,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-06",
+   "nuits": 238,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-09",
+   "nuits": 241,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-11",
+   "nuits": 243,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-13",
+   "nuits": 245,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-16",
+   "nuits": 248,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-18",
+   "nuits": 250,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-01",
+   "nuits": 232,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-03",
+   "nuits": 234,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-04",
+   "nuits": 235,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-05",
+   "nuits": 236,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-06",
+   "nuits": 237,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-09",
+   "nuits": 240,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-11",
+   "nuits": 242,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-13",
+   "nuits": 244,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-16",
+   "nuits": 247,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-18",
+   "nuits": 249,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-01",
+   "nuits": 228,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-03",
+   "nuits": 230,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-04",
+   "nuits": 231,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-05",
+   "nuits": 232,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-06",
+   "nuits": 233,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-09",
+   "nuits": 236,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-11",
+   "nuits": 238,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-13",
+   "nuits": 240,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-16",
+   "nuits": 243,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-18",
+   "nuits": 245,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-01",
+   "nuits": 227,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-03",
+   "nuits": 229,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-04",
+   "nuits": 230,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-05",
+   "nuits": 231,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-06",
+   "nuits": 232,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-09",
+   "nuits": 235,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-11",
+   "nuits": 237,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-13",
+   "nuits": 239,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-16",
+   "nuits": 242,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-18",
+   "nuits": 244,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-01",
+   "nuits": 226,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-03",
+   "nuits": 228,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-04",
+   "nuits": 229,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-05",
+   "nuits": 230,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-06",
+   "nuits": 231,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-09",
+   "nuits": 234,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-11",
+   "nuits": 236,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-13",
+   "nuits": 238,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-16",
+   "nuits": 241,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-18",
+   "nuits": 243,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-01",
+   "nuits": 225,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-03",
+   "nuits": 227,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-04",
+   "nuits": 228,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-05",
+   "nuits": 229,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-06",
+   "nuits": 230,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-09",
+   "nuits": 233,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-11",
+   "nuits": 235,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-13",
+   "nuits": 237,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-16",
+   "nuits": 240,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-18",
+   "nuits": 242,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-01",
+   "nuits": 224,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-03",
+   "nuits": 226,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-04",
+   "nuits": 227,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-05",
+   "nuits": 228,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-06",
+   "nuits": 229,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-09",
+   "nuits": 232,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-11",
+   "nuits": 234,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-13",
+   "nuits": 236,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-16",
+   "nuits": 239,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-18",
+   "nuits": 241,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-01",
+   "nuits": 221,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-03",
+   "nuits": 223,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-04",
+   "nuits": 224,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-05",
+   "nuits": 225,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-06",
+   "nuits": 226,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-09",
+   "nuits": 229,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-11",
+   "nuits": 231,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-13",
+   "nuits": 233,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-16",
+   "nuits": 236,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-18",
+   "nuits": 238,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-01",
+   "nuits": 220,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-03",
+   "nuits": 222,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-04",
+   "nuits": 223,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-05",
+   "nuits": 224,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-06",
+   "nuits": 225,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-09",
+   "nuits": 228,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-11",
+   "nuits": 230,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-13",
+   "nuits": 232,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-16",
+   "nuits": 235,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-18",
+   "nuits": 237,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-01",
+   "nuits": 219,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-03",
+   "nuits": 221,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-04",
+   "nuits": 222,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-05",
+   "nuits": 223,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-06",
+   "nuits": 224,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-09",
+   "nuits": 227,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-11",
+   "nuits": 229,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-13",
+   "nuits": 231,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-16",
+   "nuits": 234,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-18",
+   "nuits": 236,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-01",
+   "nuits": 218,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-03",
+   "nuits": 220,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-04",
+   "nuits": 221,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-05",
+   "nuits": 222,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-06",
+   "nuits": 223,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-09",
+   "nuits": 226,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-11",
+   "nuits": 228,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-13",
+   "nuits": 230,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-16",
+   "nuits": 233,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-18",
+   "nuits": 235,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-01",
+   "nuits": 217,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-03",
+   "nuits": 219,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-04",
+   "nuits": 220,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-05",
+   "nuits": 221,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-06",
+   "nuits": 222,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-09",
+   "nuits": 225,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-11",
+   "nuits": 227,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-13",
+   "nuits": 229,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-16",
+   "nuits": 232,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-18",
+   "nuits": 234,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-01",
+   "nuits": 216,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-03",
+   "nuits": 218,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-04",
+   "nuits": 219,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-05",
+   "nuits": 220,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-06",
+   "nuits": 221,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-09",
+   "nuits": 224,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-11",
+   "nuits": 226,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-13",
+   "nuits": 228,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-16",
+   "nuits": 231,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1282
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-18",
+   "nuits": 233,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-01",
+   "nuits": 215,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-03",
+   "nuits": 217,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-04",
+   "nuits": 218,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-05",
+   "nuits": 219,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-06",
+   "nuits": 220,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-09",
+   "nuits": 223,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-11",
+   "nuits": 225,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-13",
+   "nuits": 227,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-16",
+   "nuits": 230,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-18",
+   "nuits": 232,
+   "prix_min_eur": 1124,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1124,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-01",
+   "nuits": 242,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-03",
+   "nuits": 244,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-04",
+   "nuits": 245,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-05",
+   "nuits": 246,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-06",
+   "nuits": 247,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-09",
+   "nuits": 250,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-11",
+   "nuits": 252,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-13",
+   "nuits": 254,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-16",
+   "nuits": 257,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-18",
+   "nuits": 259,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-01",
+   "nuits": 241,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-03",
+   "nuits": 243,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-04",
+   "nuits": 244,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-05",
+   "nuits": 245,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-06",
+   "nuits": 246,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-09",
+   "nuits": 249,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-11",
+   "nuits": 251,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-13",
+   "nuits": 253,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-16",
+   "nuits": 256,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-18",
+   "nuits": 258,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-01",
+   "nuits": 240,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-03",
+   "nuits": 242,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-04",
+   "nuits": 243,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-05",
+   "nuits": 244,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-06",
+   "nuits": 245,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-09",
+   "nuits": 248,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-11",
+   "nuits": 250,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-13",
+   "nuits": 252,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-16",
+   "nuits": 255,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": 1252
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-18",
+   "nuits": 257,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": 1222
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-01",
+   "nuits": 239,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-03",
+   "nuits": 241,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-04",
+   "nuits": 242,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-05",
+   "nuits": 243,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-06",
+   "nuits": 244,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-09",
+   "nuits": 247,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-11",
+   "nuits": 249,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-13",
+   "nuits": 251,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-16",
+   "nuits": 254,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-18",
+   "nuits": 256,
+   "prix_min_eur": 1099,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1099,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-12",
+   "nuits": 246,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-15",
+   "nuits": 249,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-17",
+   "nuits": 251,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-19",
+   "nuits": 253,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-22",
+   "nuits": 256,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-12",
+   "nuits": 245,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-15",
+   "nuits": 248,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-17",
+   "nuits": 250,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-19",
+   "nuits": 252,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-22",
+   "nuits": 255,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-12",
+   "nuits": 244,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-15",
+   "nuits": 247,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-17",
+   "nuits": 249,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-19",
+   "nuits": 251,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-22",
+   "nuits": 254,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-12",
+   "nuits": 243,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-15",
+   "nuits": 246,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-17",
+   "nuits": 248,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-19",
+   "nuits": 250,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-22",
+   "nuits": 253,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-12",
+   "nuits": 239,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-15",
+   "nuits": 242,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-17",
+   "nuits": 244,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-19",
+   "nuits": 246,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-22",
+   "nuits": 249,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-12",
+   "nuits": 238,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-15",
+   "nuits": 241,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-17",
+   "nuits": 243,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-19",
+   "nuits": 245,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-22",
+   "nuits": 248,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-12",
+   "nuits": 237,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-15",
+   "nuits": 240,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-17",
+   "nuits": 242,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-19",
+   "nuits": 244,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-22",
+   "nuits": 247,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-12",
+   "nuits": 236,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-15",
+   "nuits": 239,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-17",
+   "nuits": 241,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-19",
+   "nuits": 243,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-22",
+   "nuits": 246,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-12",
+   "nuits": 235,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-15",
+   "nuits": 238,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-17",
+   "nuits": 240,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-19",
+   "nuits": 242,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-22",
+   "nuits": 245,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-12",
+   "nuits": 232,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-15",
+   "nuits": 235,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-17",
+   "nuits": 237,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-19",
+   "nuits": 239,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-22",
+   "nuits": 242,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-12",
+   "nuits": 231,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-15",
+   "nuits": 234,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-17",
+   "nuits": 236,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-19",
+   "nuits": 238,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-22",
+   "nuits": 241,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-12",
+   "nuits": 230,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-15",
+   "nuits": 233,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-17",
+   "nuits": 235,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-19",
+   "nuits": 237,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-22",
+   "nuits": 240,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-12",
+   "nuits": 229,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-15",
+   "nuits": 232,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-17",
+   "nuits": 234,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-19",
+   "nuits": 236,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-22",
+   "nuits": 239,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-12",
+   "nuits": 228,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-15",
+   "nuits": 231,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-17",
+   "nuits": 233,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-19",
+   "nuits": 235,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-22",
+   "nuits": 238,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-12",
+   "nuits": 227,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-15",
+   "nuits": 230,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-17",
+   "nuits": 232,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-19",
+   "nuits": 234,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-22",
+   "nuits": 237,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-12",
+   "nuits": 226,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-15",
+   "nuits": 229,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-17",
+   "nuits": 231,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-19",
+   "nuits": 233,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-22",
+   "nuits": 236,
+   "prix_min_eur": 1098,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1098,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-12",
+   "nuits": 253,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-15",
+   "nuits": 256,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-17",
+   "nuits": 258,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-19",
+   "nuits": 260,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-22",
+   "nuits": 263,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-12",
+   "nuits": 252,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-15",
+   "nuits": 255,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-17",
+   "nuits": 257,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-19",
+   "nuits": 259,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-22",
+   "nuits": 262,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-12",
+   "nuits": 251,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-15",
+   "nuits": 254,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-17",
+   "nuits": 256,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-19",
+   "nuits": 258,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-22",
+   "nuits": 261,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-12",
+   "nuits": 250,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-15",
+   "nuits": 253,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-17",
+   "nuits": 255,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-19",
+   "nuits": 257,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-22",
+   "nuits": 260,
+   "prix_min_eur": 1073,
+   "compagnie_min": "AF",
+   "prix_AF_eur": 1073,
+   "prix_TX_eur": null
+  }
+ ],
+ "sans_tarif": [
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-07",
+   "nuits": 248,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-01",
+   "retour": "2027-10-08",
+   "nuits": 249,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-07",
+   "nuits": 247,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-08",
+   "nuits": 248,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-20",
+   "nuits": 260,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-02",
+   "retour": "2027-10-23",
+   "nuits": 263,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-07",
+   "nuits": 246,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-03",
+   "retour": "2027-10-08",
+   "nuits": 247,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-07",
+   "nuits": 245,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-08",
+   "nuits": 246,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-20",
+   "nuits": 258,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-04",
+   "retour": "2027-10-23",
+   "nuits": 261,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-01",
+   "nuits": 238,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-02",
+   "nuits": 239,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-03",
+   "nuits": 240,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-04",
+   "nuits": 241,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-05",
+   "nuits": 242,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-06",
+   "nuits": 243,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-07",
+   "nuits": 244,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-08",
+   "nuits": 245,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-09",
+   "nuits": 246,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-10",
+   "nuits": 247,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-11",
+   "nuits": 248,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-12",
+   "nuits": 249,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-13",
+   "nuits": 250,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-14",
+   "nuits": 251,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-15",
+   "nuits": 252,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-16",
+   "nuits": 253,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-17",
+   "nuits": 254,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-18",
+   "nuits": 255,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-19",
+   "nuits": 256,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-20",
+   "nuits": 257,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-21",
+   "nuits": 258,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-22",
+   "nuits": 259,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-05",
+   "retour": "2027-10-23",
+   "nuits": 260,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-02",
+   "nuits": 238,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-04",
+   "nuits": 240,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-05",
+   "nuits": 241,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-06",
+   "nuits": 242,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-07",
+   "nuits": 243,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-08",
+   "nuits": 244,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-09",
+   "nuits": 245,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-14",
+   "nuits": 250,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-21",
+   "nuits": 257,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-06",
+   "retour": "2027-10-22",
+   "nuits": 258,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-01",
+   "nuits": 236,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-02",
+   "nuits": 237,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-03",
+   "nuits": 238,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-04",
+   "nuits": 239,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-05",
+   "nuits": 240,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-06",
+   "nuits": 241,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-07",
+   "nuits": 242,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-08",
+   "nuits": 243,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-09",
+   "nuits": 244,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-10",
+   "nuits": 245,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-11",
+   "nuits": 246,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-12",
+   "nuits": 247,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-13",
+   "nuits": 248,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-14",
+   "nuits": 249,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-15",
+   "nuits": 250,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-16",
+   "nuits": 251,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-17",
+   "nuits": 252,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-18",
+   "nuits": 253,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-19",
+   "nuits": 254,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-20",
+   "nuits": 255,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-21",
+   "nuits": 256,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-22",
+   "nuits": 257,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-07",
+   "retour": "2027-10-23",
+   "nuits": 258,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-07",
+   "nuits": 241,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-08",
+   "retour": "2027-10-08",
+   "nuits": 242,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-07",
+   "nuits": 240,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-08",
+   "nuits": 241,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-20",
+   "nuits": 253,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-09",
+   "retour": "2027-10-23",
+   "nuits": 256,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-07",
+   "nuits": 239,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-10",
+   "retour": "2027-10-08",
+   "nuits": 240,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-07",
+   "nuits": 238,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-08",
+   "nuits": 239,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-20",
+   "nuits": 251,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-11",
+   "retour": "2027-10-23",
+   "nuits": 254,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-07",
+   "nuits": 237,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-08",
+   "nuits": 238,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-20",
+   "nuits": 250,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-12",
+   "retour": "2027-10-23",
+   "nuits": 253,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-07",
+   "nuits": 236,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-13",
+   "retour": "2027-10-08",
+   "nuits": 237,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-07",
+   "nuits": 235,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-08",
+   "nuits": 236,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-20",
+   "nuits": 248,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-21",
+   "nuits": 249,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-14",
+   "retour": "2027-10-23",
+   "nuits": 251,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-07",
+   "nuits": 234,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-15",
+   "retour": "2027-10-08",
+   "nuits": 235,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-07",
+   "nuits": 233,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-08",
+   "nuits": 234,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-20",
+   "nuits": 246,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-16",
+   "retour": "2027-10-23",
+   "nuits": 249,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-07",
+   "nuits": 232,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-17",
+   "retour": "2027-10-08",
+   "nuits": 233,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-07",
+   "nuits": 231,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-08",
+   "nuits": 232,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-20",
+   "nuits": 244,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-18",
+   "retour": "2027-10-23",
+   "nuits": 247,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-07",
+   "nuits": 230,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-08",
+   "nuits": 231,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-20",
+   "nuits": 243,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-19",
+   "retour": "2027-10-23",
+   "nuits": 246,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-02",
+   "nuits": 224,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-07",
+   "nuits": 229,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-08",
+   "nuits": 230,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-14",
+   "nuits": 236,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-20",
+   "retour": "2027-10-21",
+   "nuits": 243,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-07",
+   "nuits": 228,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-08",
+   "nuits": 229,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-20",
+   "nuits": 241,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-21",
+   "retour": "2027-10-23",
+   "nuits": 244,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-07",
+   "nuits": 227,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-22",
+   "retour": "2027-10-08",
+   "nuits": 228,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-07",
+   "nuits": 226,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-08",
+   "nuits": 227,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-20",
+   "nuits": 239,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-23",
+   "retour": "2027-10-23",
+   "nuits": 242,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-07",
+   "nuits": 225,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-24",
+   "retour": "2027-10-08",
+   "nuits": 226,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-07",
+   "nuits": 224,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-08",
+   "nuits": 225,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-20",
+   "nuits": 237,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-25",
+   "retour": "2027-10-23",
+   "nuits": 240,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-07",
+   "nuits": 223,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-08",
+   "nuits": 224,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-20",
+   "nuits": 236,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-26",
+   "retour": "2027-10-23",
+   "nuits": 239,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-07",
+   "nuits": 222,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-27",
+   "retour": "2027-10-08",
+   "nuits": 223,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-07",
+   "nuits": 221,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-08",
+   "nuits": 222,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-20",
+   "nuits": 234,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  },
+  {
+   "aller": "2027-02-28",
+   "retour": "2027-10-23",
+   "nuits": 237,
+   "prix_min_eur": null,
+   "compagnie_min": null,
+   "prix_AF_eur": null,
+   "prix_TX_eur": null
+  }
+ ]
+}
